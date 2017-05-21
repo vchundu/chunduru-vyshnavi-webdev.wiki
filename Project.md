@@ -8,7 +8,7 @@ Currently, with Spotify, users can either only view a playlist, or they can dire
 
 **Libraries**
 
-It will be using this API for Spotify Web, which I found through programmable web [here.](https://www.programmableweb.com/api/spotify-web) [Here](https://github.com/thelinmichael/spotify-web-api-node) is a link to the github of a version of the API that is specific for Node.js.
+It will be using this API for Spotify Web, which I found through programmable web [here.](https://www.programmableweb.com/api/spotify-web) [Here](https://github.com/thelinmichael/spotify-web-api-node) is a link to the github of a version of the API that is specific for Node.js. [This](https://github.com/willianjusten/awesome-audio-visualization) is a list of helpful tutorials for music visualization.
 
 **Domain Elements**
 
